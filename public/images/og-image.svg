@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Lukhanyo Iwethu open graph image</title>
+  <desc id="desc">Open graph image with the Lukhanyo Iwethu name and mission statement.</desc>
+  <rect width="1200" height="630" fill="#FAFAF5"/>
+  <circle cx="920" cy="120" r="110" fill="#F59E0B" opacity="0.23"/>
+  <circle cx="170" cy="500" r="130" fill="#2E7D32" opacity="0.12"/>
+  <rect x="80" y="80" width="1040" height="470" rx="40" fill="#FFFFFF"/>
+  <rect x="120" y="126" width="118" height="118" rx="28" fill="#2E7D32"/>
+  <path d="M150 205c18-36 43-54 69-54 26 0 51 18 69 54" fill="none" stroke="#FFF5DE" stroke-linecap="round" stroke-width="10"/>
+  <path d="M219 138c12 23 27 35 47 40-20 5-35 17-47 40-12-23-27-35-47-40 20-5 35-17 47-40Z" fill="#F59E0B"/>
+  <text x="285" y="185" font-family="Arial, sans-serif" font-size="50" font-weight="700" fill="#1F2937">Lukhanyo Iwethu</text>
+  <text x="285" y="252" font-family="Arial, sans-serif" font-size="28" fill="#2E7D32">Empowering youth, illuminating futures</text>
+  <text x="120" y="350" font-family="Arial, sans-serif" font-size="30" fill="#6B7280">Inclusive education, mental health awareness, and advocacy for children</text>
+  <text x="120" y="392" font-family="Arial, sans-serif" font-size="30" fill="#6B7280">and youth in rural communities.</text>
+</svg>

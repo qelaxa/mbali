@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Programs in action</title>
+  <desc id="desc">An illustrated triptych showing inclusive education, mental health dialogue, and youth storytelling in rural South African settings.</desc>
+  <rect width="1200" height="900" fill="#F8F4EA" />
+  <circle cx="996" cy="122" r="94" fill="#F5B04B" opacity="0.76" />
+  <path d="M0 285C170 236 312 236 460 284C608 331 760 343 934 294C1049 261 1132 260 1200 271V900H0Z" fill="#D5E2C3" />
+  <rect x="118" y="176" width="964" height="586" rx="52" fill="#FFF9EF" />
+  <rect x="168" y="236" width="260" height="466" rx="34" fill="#EAF3E8" />
+  <rect x="470" y="236" width="260" height="466" rx="34" fill="#FFF0D7" />
+  <rect x="772" y="236" width="260" height="466" rx="34" fill="#E8F1F7" />
+  <rect x="220" y="308" width="156" height="114" rx="22" fill="#FFFFFF" />
+  <rect x="522" y="302" width="154" height="128" rx="24" fill="#FFFFFF" />
+  <rect x="824" y="302" width="156" height="114" rx="22" fill="#FFFFFF" />
+  <circle cx="298" cy="504" r="52" fill="#6F8F53" />
+  <circle cx="254" cy="530" r="46" fill="#8AAA63" />
+  <circle cx="342" cy="535" r="48" fill="#7FA05E" />
+  <rect x="288" y="526" width="20" height="102" rx="10" fill="#7B543E" />
+  <circle cx="298" cy="350" r="34" fill="#73452F" />
+  <path d="M256 462C268 390 284 364 298 364C311 364 327 390 340 462V520H256Z" fill="#2E7D32" />
+  <path d="M232 448H364" stroke="#A65A3A" stroke-width="12" stroke-linecap="round" />
+  <circle cx="598" cy="350" r="34" fill="#764830" />
+  <path d="M557 458C567 392 585 366 598 366C611 366 629 392 640 458V516H557Z" fill="#F5B04B" />
+  <circle cx="562" cy="526" r="28" fill="#A65A3A" />
+  <circle cx="634" cy="526" r="28" fill="#2E7D32" />
+  <path d="M559 580C574 544 587 526 598 526C609 526 622 544 637 580" fill="none" stroke="#7C5138" stroke-width="10" stroke-linecap="round" />
+  <circle cx="900" cy="350" r="34" fill="#6C4330" />
+  <path d="M860 454C871 392 887 366 900 366C913 366 929 392 940 454V514H860Z" fill="#A65A3A" />
+  <rect x="858" y="542" width="86" height="118" rx="18" fill="#2E7D32" />
+  <path d="M958 446C981 450 999 459 1014 472" fill="none" stroke="#F5B04B" stroke-width="12" stroke-linecap="round" />
+  <path d="M962 420C993 425 1020 437 1041 456" fill="none" stroke="#F5B04B" stroke-width="10" stroke-linecap="round" opacity="0.8" />
+  <rect x="194" y="638" width="208" height="18" rx="9" fill="#2E7D32" opacity="0.85" />
+  <rect x="498" y="638" width="208" height="18" rx="9" fill="#A65A3A" opacity="0.85" />
+  <rect x="802" y="638" width="208" height="18" rx="9" fill="#F5B04B" opacity="0.9" />
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Community conversation in a rural South African village</title>
+  <desc id="desc">An illustrated scene of caregivers, youth, and facilitators sitting in a circle beneath a large tree with rolling hills in the distance.</desc>
+  <defs>
+    <linearGradient id="aboutSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DBE9F1" />
+      <stop offset="100%" stop-color="#FFF7EB" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#aboutSky)" />
+  <circle cx="196" cy="164" r="92" fill="#F5B04B" opacity="0.82" />
+  <path d="M0 392C184 317 334 318 475 372C616 426 750 430 934 356C1040 313 1125 308 1200 333V900H0Z" fill="#C8D9AF" />
+  <path d="M0 496C143 454 266 446 413 476C560 506 678 515 835 471C992 427 1110 434 1200 470V900H0Z" fill="#9DBA7C" />
+  <path d="M0 610C132 567 237 560 379 586C522 612 636 625 786 585C937 546 1068 557 1200 611V900H0Z" fill="#7FA05E" />
+  <rect x="146" y="286" width="910" height="496" rx="48" fill="#FFF8EE" />
+  <path d="M310 736C375 644 433 595 600 595C766 595 827 644 891 736Z" fill="#E9D3A8" />
+  <path d="M343 736C408 664 466 631 600 631C734 631 791 664 857 736Z" fill="#F5EAD6" />
+  <path d="M405 736H794" stroke="#2E7D32" stroke-width="14" stroke-linecap="round" opacity="0.7" />
+  <path d="M420 700H780" stroke="#A65A3A" stroke-width="14" stroke-linecap="round" opacity="0.78" />
+  <rect x="882" y="392" width="116" height="234" rx="18" fill="#E4CAA0" />
+  <path d="M852 392L940 330L1028 392Z" fill="#A65A3A" />
+  <rect x="920" y="458" width="40" height="168" rx="12" fill="#C99F75" />
+  <circle cx="606" cy="316" r="86" fill="#779A56" />
+  <circle cx="540" cy="340" r="72" fill="#6B8E50" />
+  <circle cx="678" cy="352" r="78" fill="#84A85D" />
+  <circle cx="608" cy="404" r="68" fill="#7EA25C" />
+  <rect x="578" y="352" width="42" height="210" rx="20" fill="#75503B" />
+  <g transform="translate(372 640)">
+    <circle cx="0" cy="0" r="26" fill="#6D4330" />
+    <path d="M-32 92C-22 47 -8 32 0 32C8 32 23 47 32 92V128H-32Z" fill="#2E7D32" />
+  </g>
+  <g transform="translate(486 694)">
+    <circle cx="0" cy="-52" r="26" fill="#7A492F" />
+    <path d="M-30 40C-21 -3 -8 -18 0 -18C8 -18 21 -3 30 40V76H-30Z" fill="#F5B04B" />
+  </g>
+  <g transform="translate(602 712)">
+    <circle cx="0" cy="-70" r="26" fill="#6C4330" />
+    <path d="M-34 28C-22 -10 -10 -18 0 -18C10 -18 22 -10 34 28V70H-34Z" fill="#A65A3A" />
+  </g>
+  <g transform="translate(718 694)">
+    <circle cx="0" cy="-52" r="26" fill="#6B4330" />
+    <path d="M-30 40C-21 -3 -8 -18 0 -18C8 -18 21 -3 30 40V76H-30Z" fill="#2E7D32" />
+  </g>
+  <g transform="translate(832 640)">
+    <circle cx="0" cy="0" r="26" fill="#76482F" />
+    <path d="M-32 92C-22 47 -8 32 0 32C8 32 23 47 32 92V128H-32Z" fill="#F5B04B" />
+  </g>
+  <path d="M306 764H892" stroke="#F5B04B" stroke-width="14" stroke-linecap="round" />
+  <rect x="198" y="718" width="176" height="18" rx="9" fill="#2E7D32" />
+  <rect x="826" y="718" width="176" height="18" rx="9" fill="#A65A3A" />
+</svg>

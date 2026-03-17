@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Inclusive education in rural South Africa</title>
+  <desc id="desc">An illustrated scene of children, a facilitator, and a wheelchair user learning together near a school in a rural South African landscape.</desc>
+  <defs>
+    <linearGradient id="heroSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DCEAF3" />
+      <stop offset="58%" stop-color="#F7F2E6" />
+      <stop offset="100%" stop-color="#F0E6D7" />
+    </linearGradient>
+    <linearGradient id="heroGround" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B5C98E" />
+      <stop offset="100%" stop-color="#7BA264" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#heroSky)" />
+  <circle cx="962" cy="142" r="86" fill="#F5B04B" opacity="0.88" />
+  <path d="M0 374C135 309 235 308 345 346C454 383 566 389 705 340C845 292 994 281 1200 357V900H0Z" fill="#B2C89A" />
+  <path d="M0 470C158 416 286 410 399 447C513 484 617 486 769 432C921 377 1035 385 1200 458V900H0Z" fill="#90B175" />
+  <path d="M0 555C173 513 315 507 438 536C560 564 687 573 842 529C996 485 1102 495 1200 538V900H0Z" fill="url(#heroGround)" />
+  <rect x="176" y="308" width="850" height="472" rx="48" fill="#FFF8EE" />
+  <path d="M216 360L472 218H821L984 360Z" fill="#A65A3A" />
+  <rect x="257" y="383" width="463" height="237" rx="22" fill="#FFFFFF" />
+  <rect x="761" y="383" width="182" height="303" rx="24" fill="#E9D5B5" />
+  <rect x="298" y="431" width="146" height="78" rx="16" fill="#DCEAF3" />
+  <rect x="477" y="431" width="146" height="78" rx="16" fill="#DCEAF3" />
+  <rect x="298" y="531" width="146" height="78" rx="16" fill="#DCEAF3" />
+  <rect x="477" y="531" width="146" height="78" rx="16" fill="#DCEAF3" />
+  <rect x="812" y="460" width="82" height="226" rx="12" fill="#D1B287" />
+  <rect x="375" y="648" width="352" height="22" rx="11" fill="#E9D5B5" />
+  <rect x="323" y="674" width="454" height="26" rx="13" fill="#C9B48E" opacity="0.72" />
+  <path d="M112 624C177 596 221 598 292 628C364 659 421 658 501 622C580 585 644 584 720 620C797 656 862 661 944 621C1027 582 1096 580 1200 628V900H0V654C36 654 76 640 112 624Z" fill="#6E8F53" />
+  <rect x="156" y="700" width="888" height="112" rx="26" fill="#F4E7D2" />
+  <path d="M185 740H1010" stroke="#D5B06E" stroke-width="14" stroke-linecap="round" />
+  <path d="M190 778H948" stroke="#2E7D32" stroke-width="12" stroke-linecap="round" opacity="0.8" />
+  <circle cx="167" cy="420" r="35" fill="#8AA566" />
+  <circle cx="211" cy="384" r="48" fill="#7E9C5F" />
+  <circle cx="248" cy="428" r="39" fill="#7AA062" />
+  <rect x="203" y="430" width="18" height="100" rx="9" fill="#7D563D" />
+  <circle cx="880" cy="300" r="26" fill="#8FA863" />
+  <circle cx="916" cy="277" r="34" fill="#7D9E5B" />
+  <circle cx="949" cy="307" r="28" fill="#86A75F" />
+  <rect x="913" y="309" width="12" height="84" rx="6" fill="#7D563D" />
+  <g transform="translate(344 535)">
+    <circle cx="0" cy="0" r="28" fill="#6A4330" />
+    <path d="M-34 96C-24 52 -6 32 0 32C7 32 24 52 34 96V132H-34Z" fill="#F5B04B" />
+    <path d="M-8 80H8V156H-8Z" fill="#6A4330" />
+  </g>
+  <g transform="translate(528 538)">
+    <circle cx="0" cy="0" r="28" fill="#7A4A2E" />
+    <path d="M-34 96C-21 50 -7 34 0 34C7 34 21 50 34 96V134H-34Z" fill="#2E7D32" />
+    <path d="M-8 84H8V160H-8Z" fill="#7A4A2E" />
+  </g>
+  <g transform="translate(690 552)">
+    <circle cx="0" cy="0" r="28" fill="#6A4330" />
+    <path d="M-33 93C-22 49 -8 36 0 36C8 36 22 49 33 93V134H-33Z" fill="#A65A3A" />
+    <path d="M-36 126C-18 112 19 112 36 126" fill="none" stroke="#6A4330" stroke-width="10" stroke-linecap="round" />
+    <circle cx="-42" cy="128" r="32" fill="none" stroke="#44525A" stroke-width="10" />
+    <path d="M10 98L-16 118" stroke="#44525A" stroke-width="8" stroke-linecap="round" />
+  </g>
+  <g transform="translate(881 558)">
+    <circle cx="0" cy="0" r="30" fill="#73452E" />
+    <path d="M-38 118C-20 56 -6 38 0 38C7 38 22 56 38 118V152H-38Z" fill="#F5B04B" />
+    <path d="M-6 100H6V172H-6Z" fill="#73452E" />
+    <path d="M-56 118H-14" stroke="#73452E" stroke-width="8" stroke-linecap="round" />
+  </g>
+  <rect x="198" y="722" width="822" height="18" rx="9" fill="#A65A3A" opacity="0.82" />
+  <rect x="198" y="760" width="822" height="18" rx="9" fill="#2E7D32" opacity="0.82" />
+</svg>

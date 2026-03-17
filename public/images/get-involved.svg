@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Volunteering and partnership support</title>
+  <desc id="desc">An illustrated scene of volunteers and partners carrying books, supplies, and seedlings to support children and youth in a rural South African community.</desc>
+  <rect width="1200" height="900" fill="#FBF4E7" />
+  <circle cx="998" cy="150" r="92" fill="#F5B04B" opacity="0.84" />
+  <path d="M0 356C155 303 290 299 434 344C578 388 722 399 922 342C1039 309 1122 309 1200 322V900H0Z" fill="#D7E2C7" />
+  <path d="M0 496C181 451 334 446 498 485C663 523 815 523 985 477C1098 446 1168 451 1200 459V900H0Z" fill="#AAC086" />
+  <rect x="130" y="220" width="948" height="558" rx="52" fill="#FFF8EF" />
+  <rect x="190" y="306" width="204" height="332" rx="32" fill="#E8F1F8" />
+  <rect x="438" y="306" width="286" height="332" rx="32" fill="#FFF0D7" />
+  <rect x="768" y="306" width="250" height="332" rx="32" fill="#EAF3E8" />
+  <rect x="234" y="382" width="116" height="146" rx="20" fill="#A65A3A" />
+  <path d="M259 416H325" stroke="#FFF8EF" stroke-width="10" stroke-linecap="round" />
+  <path d="M259 452H325" stroke="#FFF8EF" stroke-width="10" stroke-linecap="round" />
+  <path d="M259 488H325" stroke="#FFF8EF" stroke-width="10" stroke-linecap="round" />
+  <circle cx="572" cy="382" r="34" fill="#6C4330" />
+  <path d="M530 492C542 422 556 396 572 396C588 396 603 422 614 492V554H530Z" fill="#2E7D32" />
+  <circle cx="626" cy="382" r="34" fill="#7A492F" />
+  <path d="M584 492C595 422 610 396 626 396C642 396 657 422 668 492V554H584Z" fill="#F5B04B" />
+  <path d="M614 526L738 420" stroke="#7A4C34" stroke-width="10" stroke-linecap="round" />
+  <circle cx="884" cy="392" r="30" fill="#7A4A2F" />
+  <path d="M844 482C856 426 870 406 884 406C898 406 912 426 924 482V536H844Z" fill="#A65A3A" />
+  <circle cx="950" cy="392" r="24" fill="#6D4330" />
+  <path d="M918 468C928 426 938 412 950 412C962 412 972 426 982 468V518H918Z" fill="#2E7D32" />
+  <path d="M900 504C920 482 938 474 950 474C962 474 980 482 1000 504" fill="none" stroke="#7EA25C" stroke-width="10" stroke-linecap="round" />
+  <path d="M898 504C878 492 865 474 865 458C881 460 900 476 914 494" fill="#7EA25C" />
+  <path d="M1002 504C1022 492 1035 474 1035 458C1019 460 1000 476 986 494" fill="#7EA25C" />
+  <rect x="182" y="698" width="844" height="18" rx="9" fill="#2E7D32" />
+  <rect x="182" y="734" width="844" height="18" rx="9" fill="#F5B04B" />
+</svg>

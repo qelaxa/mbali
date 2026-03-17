@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Warm contact and support setting</title>
+  <desc id="desc">An illustrated community support desk with stationery, a laptop, a South Africa map outline, and local details for a welcoming contact page.</desc>
+  <rect width="1200" height="900" fill="#EEF5EE" />
+  <circle cx="198" cy="154" r="88" fill="#F5B04B" opacity="0.8" />
+  <path d="M0 344C149 300 297 297 450 340C603 383 739 392 912 345C1030 312 1118 313 1200 330V900H0Z" fill="#D6E3D1" />
+  <rect x="128" y="216" width="948" height="568" rx="54" fill="#FFF8EF" />
+  <rect x="184" y="280" width="308" height="438" rx="32" fill="#FFF0D7" />
+  <rect x="536" y="280" width="488" height="182" rx="32" fill="#EAF2FB" />
+  <rect x="536" y="500" width="488" height="218" rx="32" fill="#EAF3E8" />
+  <circle cx="340" cy="384" r="54" fill="#6E4430" />
+  <path d="M276 520C293 430 314 404 340 404C366 404 387 430 404 520V606H276Z" fill="#2E7D32" />
+  <path d="M250 618H430" stroke="#A65A3A" stroke-width="14" stroke-linecap="round" />
+  <path d="M234 660H446" stroke="#F5B04B" stroke-width="12" stroke-linecap="round" />
+  <path d="M616 340H942" stroke="#2E7D32" stroke-width="16" stroke-linecap="round" />
+  <path d="M616 382H886" stroke="#A65A3A" stroke-width="12" stroke-linecap="round" />
+  <path d="M646 588H946" stroke="#2E7D32" stroke-width="16" stroke-linecap="round" />
+  <path d="M646 630H884" stroke="#A65A3A" stroke-width="12" stroke-linecap="round" />
+  <path d="M760 524L786 560L818 540L844 566L884 520" fill="none" stroke="#F5B04B" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M720 350C745 330 777 321 807 324C837 326 862 343 872 368C861 395 836 413 807 415C778 418 745 406 720 386C696 367 696 369 720 350Z" fill="none" stroke="#2E7D32" stroke-width="10" stroke-linejoin="round" />
+  <circle cx="948" cy="596" r="32" fill="#7EA25C" />
+  <circle cx="910" cy="620" r="28" fill="#6E8F53" />
+  <rect x="924" y="624" width="10" height="64" rx="5" fill="#7C543C" />
+  <rect x="182" y="734" width="844" height="18" rx="9" fill="#A65A3A" />
+  <rect x="182" y="766" width="844" height="18" rx="9" fill="#2E7D32" />
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Youth storytelling and advocacy</title>
+  <desc id="desc">An illustrated scene of young people creating stories and digital advocacy content in a South African community setting.</desc>
+  <rect width="1200" height="900" fill="#EEF4F1" />
+  <circle cx="188" cy="154" r="90" fill="#F5B04B" opacity="0.8" />
+  <path d="M0 365C181 308 327 306 469 354C610 401 754 407 934 353C1042 320 1129 320 1200 335V900H0Z" fill="#D2E1D3" />
+  <path d="M0 487C159 446 301 439 448 476C595 513 730 514 894 469C1058 423 1130 430 1200 456V900H0Z" fill="#A8BE9A" />
+  <rect x="122" y="210" width="960" height="574" rx="52" fill="#FFF9F0" />
+  <rect x="186" y="278" width="388" height="438" rx="34" fill="#2E7D32" />
+  <rect x="626" y="278" width="392" height="126" rx="28" fill="#FFF0D8" />
+  <rect x="626" y="436" width="392" height="126" rx="28" fill="#EAF2FB" />
+  <rect x="626" y="594" width="392" height="126" rx="28" fill="#FFF0D8" />
+  <circle cx="378" cy="370" r="56" fill="#F5E6CB" />
+  <path d="M312 508C330 421 351 396 378 396C405 396 426 421 444 508V592H312Z" fill="#F5B04B" />
+  <rect x="314" y="616" width="128" height="54" rx="18" fill="#FFFFFF" opacity="0.92" />
+  <path d="M346 642H410" stroke="#2E7D32" stroke-width="10" stroke-linecap="round" />
+  <path d="M474 338C512 345 542 359 566 381" fill="none" stroke="#F5B04B" stroke-width="12" stroke-linecap="round" />
+  <path d="M480 302C529 308 568 324 600 351" fill="none" stroke="#F5B04B" stroke-width="10" stroke-linecap="round" opacity="0.82" />
+  <circle cx="748" cy="338" r="28" fill="#76492F" />
+  <path d="M710 418C722 366 735 352 748 352C761 352 773 366 785 418V456H710Z" fill="#A65A3A" />
+  <circle cx="810" cy="338" r="28" fill="#6C4330" />
+  <path d="M772 418C785 366 798 352 810 352C823 352 836 366 848 418V456H772Z" fill="#2E7D32" />
+  <circle cx="876" cy="338" r="28" fill="#76492F" />
+  <path d="M838 418C850 366 864 352 876 352C888 352 902 366 914 418V456H838Z" fill="#F5B04B" />
+  <path d="M674 474H958" stroke="#2E7D32" stroke-width="14" stroke-linecap="round" />
+  <path d="M674 506H900" stroke="#A65A3A" stroke-width="12" stroke-linecap="round" />
+  <path d="M674 632H948" stroke="#A65A3A" stroke-width="14" stroke-linecap="round" />
+  <path d="M674 664H886" stroke="#2E7D32" stroke-width="12" stroke-linecap="round" />
+  <rect x="232" y="730" width="742" height="18" rx="9" fill="#F5B04B" />
+  <rect x="232" y="760" width="742" height="18" rx="9" fill="#2E7D32" opacity="0.84" />
+</svg>
